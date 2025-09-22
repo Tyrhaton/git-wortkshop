@@ -1,3 +1,6 @@
 Hello, World!
 
-version v1.0.0
+Welkom bij deze workshop!
+
+
+version v1.0.1
